@@ -1,0 +1,86 @@
+body {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 32px;
+    background: #fafafa;
+}
+
+.display-demo {
+    border: 1px solid #999;
+    padding: 20px;
+    margin-bottom: 40px;
+}
+
+.inline-demo {
+    display: inline;
+    background: #d2e3fc;
+    border: 2px dashed #666;
+    padding: 15px;
+    margin-bottom: 40px;
+}
+
+.block-demo {
+    display: block;
+    background: #fde3fc;
+    border: 2px dashed #666;
+    padding: 15px;
+    margin-bottom: 40px;
+    width: 100%;
+}
+.inline-block-demo {
+    display: inline-block;
+    background: #2ef7d4;
+    border: 2px dashed #999;
+    padding: 15px;
+    margin-bottom: 40px;
+}
+
+.position-demo {
+    border: 2px dashed #999;
+    padding: 20px;
+    height: 160px;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.pos-box {
+    padding: 12px 18px;
+    display: inline-block;
+    margin-right: 12px;
+    border: 2px dashed #999;
+}
+
+.static-demo {
+    position: static;
+    background: fff3cd;
+}
+.relative-demo {
+    position: relative;
+    top: 20px;
+    left: 20px;
+    background: #d1e7dd;
+}
+.absolute-demo {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: #f8d7da
+}
+
+.flex-demo {
+    border: 2px solid #999;
+    padding: 20px;
+    display: flex;
+    gap:10px;
+    justify-content: center;
+}
+
+.flex-item {
+    width: 60px;
+    height: 60px;
+    background: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px dashed #999;
+}
